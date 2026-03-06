@@ -1,0 +1,30 @@
+Back-end kod för en Scrum Board
+
+Hur man instalerrar koden:
+1. Ladda ner repot till din dator 
+2. Navigera till projektet i terminalen.
+3. Installera dependencies. -> npm i 
+4. Starta dev-servern -> npm run dev
+
+För att bygga projektet / transpilera TypeScript till JavaScript -> npm run build i terminalen
+(Är dev-servern igång, stäng den först med ctrl + c eller q + enter)
+_____________________________________________________________________________________________________________
+
+Om koden:
+
+Backend är byggd med TypeScript i Node.js med Express och använder ett REST API där data skickas som JSON. TypeScript transpileras till JavaScript i dist-mappen innan deployment.
+
+(TypeScript – Används för typ-säker serverutveckling
+ Node.js – JavaScript-runtime som används för att köra servern
+ Express – Webbframework som används för att skapa REST API
+ REST API – Används för kommunikation mellan frontend och backend
+ JSON – Dataformat som används vid skickande och mottagning av data)
+
+Funktioner:
+- Skapa nya assignments
+- Lägga till nya team-members
+- Tilldela assignments till members
+- Ändra status på assignments (New → Doing → Done)
+- Ta bort assignments
+- Listor av alla medlemmar i team:en
+_____________________________________________________________________________________________________________
